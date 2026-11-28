@@ -1,0 +1,28 @@
+{
+  "vars": {
+    "tf/bg-page": "VariableID:1",
+    "tf/surface": "VariableID:2",
+    "tf/surface-muted": "VariableID:3",
+    "tf/ink-primary": "VariableID:4",
+    "tf/ink-secondary": "VariableID:5",
+    "tf/ink-muted": "VariableID:6",
+    "tf/border-subtle": "VariableID:7",
+    "tf/accent-blue": "VariableID:8",
+    "tf/fit-emerald": "VariableID:9",
+    "tf/fit-emerald-bg": "VariableID:10",
+    "tf/bid-amber": "VariableID:11",
+    "tf/bid-amber-bg": "VariableID:12",
+    "tf/danger-red": "VariableID:13",
+    "tf/footer-navy": "VariableID:14",
+    "tf/radius-card": "VariableID:15",
+    "tf/radius-pill": "VariableID:16"
+  },
+  "components": {
+    "TF/ProductCatalogCard": 118587,
+    "TF/SizeComparisonBar": 118600,
+    "TF/BidActionCard": 118607,
+    "TF/WalletSummaryCard": 118633,
+    "TF/OOTDPostCard": 118653,
+    "TF/FooterApple": 118666
+  }
+}
