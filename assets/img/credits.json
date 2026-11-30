@@ -144,6 +144,109 @@
    "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Coat,_woman%27s_(AM_1996.207.2-6).jpg",
    "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f128387196.webp",
+   "files": [
+    "photo-f128387196-500.webp",
+    "photo-f128387196-960.webp",
+    "photo-f128387196.webp"
+   ],
+   "id": "f128387196",
+   "alt": "Person in a fleece jacket or teddy jacket",
+   "by": "Kauey",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Person_in_a_fleece_jacket_or_teddy_jacket.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f113057197-960.webp",
+   "files": [
+    "photo-f113057197-500.webp",
+    "photo-f113057197-960.webp"
+   ],
+   "id": "f113057197",
+   "alt": "Pull à capuche à bras ouverts",
+   "by": "Tpe.g5.stan",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Pull_%C3%A0_capuche_%C3%A0_bras_ouverts.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f59495809.webp",
+   "files": [
+    "photo-f59495809-500.webp",
+    "photo-f59495809-960.webp",
+    "photo-f59495809.webp"
+   ],
+   "id": "f59495809",
+   "alt": "Jeans",
+   "by": "Levi Strauss & Co.",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Jeans_MET_1978.175.3_B.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f144070398.webp",
+   "files": [
+    "photo-f144070398-500.webp",
+    "photo-f144070398-960.webp",
+    "photo-f144070398.webp"
+   ],
+   "id": "f144070398",
+   "alt": "Slitna jeans för män i bomull med lagade med sick-sacksöm på knäna. 032s8YepsD7C",
+   "by": "Unknown author",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Slitna_jeans_f%C3%B6r_m%C3%A4n_i_bomull_med_lagade_med_sick-sacks%C3%B6m_p%C3%A5_kn%C3%A4na._032s8YepsD7C.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f357888-960.webp",
+   "files": [
+    "photo-f357888-500.webp",
+    "photo-f357888-960.webp"
+   ],
+   "id": "f357888",
+   "alt": "Grey knitted sweater",
+   "by": "Unknown author",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Grey_knitted_sweater.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f128695951.webp",
+   "files": [
+    "photo-f128695951-500.webp",
+    "photo-f128695951-960.webp",
+    "photo-f128695951.webp"
+   ],
+   "id": "f128695951",
+   "alt": "Knitted Sweater",
+   "by": "Kyle Cassidy",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Knitted_Sweater.jpg",
+   "source": "Wikimedia Commons"
+  },
+  {
+   "file": "photo-f10859211.webp",
+   "files": [
+    "photo-f10859211-500.webp",
+    "photo-f10859211-960.webp",
+    "photo-f10859211.webp"
+   ],
+   "id": "f10859211",
+   "alt": "Windbreaker Jacket, Hood Outside",
+   "by": "Ingolfson",
+   "licence": "Public domain",
+   "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Windbreaker_Jacket,_Hood_Outside.jpg",
+   "source": "Wikimedia Commons"
   }
  ]
 }

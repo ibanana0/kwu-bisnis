@@ -314,7 +314,7 @@ def main():
                                 width=560, height=44, fill=C_SURFACE,
                                 cornerRadius=12, stroke=C_BORDER, strokeWeight=1)
     create_text("", parent=search_input, x=16, y=0, width=528, height=40,
-                fontSize=14, fill=C_INK, textAlignVertical="center")
+                fontSize=14, fill=C_INK, textAlignVertical="middle")
 
     # Sort bar
     sort_bar = create_frame("Sort Bar", parent=search, x=80, y=208, width=1280,
